@@ -1,0 +1,7 @@
+{
+  "poll_seconds": 90,
+  "fetch_mode": "auto",
+  "notify_price_drop": true,
+  "notify_out_of_stock": false,
+  "heartbeat_hour_ist": 9
+}

@@ -1,0 +1,55 @@
+# ============================================================
+#  MY FIRSTCRY WATCHLIST
+#  One product link per line. Lines starting with # are notes.
+#
+#  To ADD a car   : paste its FirstCry product link on a new line.
+#  To REMOVE a car: delete its line (or put a # at the very start).
+#  Optional price cap: add  max=500  after the link, e.g.
+#      https://www.firstcry.com/.../12345/product-detail max=500
+#  (you'll then only get "in stock" alerts when price is 500 or less)
+# ============================================================
+
+# 1  Porsche 911 GT3 RS (Cyan)
+https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-gt3-rs-die-cast-model-cyan/25045656/product-detail
+
+# 2  McLaren F1 (Royal Blue)
+https://www.firstcry.com/hot-wheels/hot-wheels-mclaren-f1hw-fan-driven-series-die-cast-mode-royal-blue/25045642/product-detail
+
+# 3  BMW M4 GT3 (Black)
+https://www.firstcry.com/hot-wheels/hot-wheels-bmw-m4-gt3-die-cast-car-hw-starting-grid-#73-250-black/25053204/product-detail
+
+# 4  Ferrari 308 GTS (Red)
+https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-car-ferrari-series-#33-250-red/25052440/product-detail
+
+# 5  Porsche 911 Turbo Cabriolet (Silver/Black)
+https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail
+
+# 6  Nissan Skyline GT-R BNR34 (Black)
+https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-r-bnr34-die-cast-car-from-hw-j-importss-series-#199-250-black/25045161/product-detail
+
+# 7  Matchbox Bugatti Tourbillon
+https://www.firstcry.com/matchbox/matchhbox-collectors-series-2026-bugatti-tourbillon-die-cast-toy-car20-20/24961253/product-detail
+
+# 8  Car Culture Team Transport - 97 Porsche 911 GT3 (Light Green)
+https://www.firstcry.com/hot-wheels/hot-wheels-car-culture-team-transport-97-porsche-911-gt3-r992-with-fleet-flyer-transport-truck-in-light-green/24854850/product-detail
+
+# 9  Ford GT40 (Black)
+https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail
+
+# 10 Premium Car Culture Cyberpunk 2077 2-Pack (Golden)
+https://www.firstcry.com/hot-wheels/hot-wheels-premium-car-culture-cyberpunk-2077-2-pack-die-cast-models-of-the-porsche-930-and-quadra-turbo-r-v-tech-die-cast-free-wheel-models-golden/25079681/product-detail
+
+# 11 Silver Series Vintage Club Mercedes-Benz 300 SL
+https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-models-5-5-silver-series-vintage-club-mercedes-benz-300-sl-die-cast-car-pista/24390967/product-detail
+
+# 12 Party Wagon (Yellow)
+https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail
+
+# 13 Nissan Skyline HT 2000GT-X (Black)
+https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail
+
+# 14 Premium Car Culture McLaren 2-Pack (White)
+https://www.firstcry.com/hot-wheels/hot-wheels-premium-car-culture-mclaren-2-pack-die-cast-free-wheel-models-white/25079675/product-detail
+
+# 15 BMW M3 Wagon (Blue and Gold)
+https://www.firstcry.com/hot-wheels/hot-wheels-bmw-m3-wagon-die-cast-free-wheel-toy-car-blue-and-gold/24514773/product-detail

@@ -1,0 +1,44 @@
+name: Diagnose (run once to test)
+
+on:
+  workflow_dispatch:
+    inputs:
+      browser:
+        description: "Also test with a real browser (slower, shows what a visitor sees)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Install browser
+        if: ${{ inputs.browser }}
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run diagnose
+        run: python diagnose.py ${{ inputs.browser && '--browser' || '' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Save debug files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnose-files
+          path: diag_out/
+          if-no-files-found: ignore

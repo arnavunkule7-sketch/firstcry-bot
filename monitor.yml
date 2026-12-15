@@ -1,0 +1,56 @@
+name: FirstCry Stock Monitor
+
+on:
+  schedule:
+    # A fresh 24/7 run starts every ~5 hours (UTC clock). Each run lives ~5h45m,
+    # so the next one starts BEFORE the old one ends -> no gap.
+    - cron: "17 0,5,10,15,20 * * *"
+  workflow_dispatch: {}          # "Run workflow" button
+  push:                          # editing your list or settings restarts the bot at once
+    branches: [main]
+    paths:
+      - watchlist.txt
+      - config.json
+      - scraper.py
+      - .github/workflows/monitor.yml
+
+permissions:
+  contents: write                # lets the bot save its memory (state.json)
+
+concurrency:
+  group: firstcry-monitor
+  cancel-in-progress: true       # a newer run replaces the older one cleanly
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Which fetch mode?
+        id: cfg
+        run: |
+          mode=$(python -c "import json;print(json.load(open('config.json')).get('fetch_mode','auto'))" 2>/dev/null || echo auto)
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+
+      - name: Install browser (only if needed)
+        if: steps.cfg.outputs.mode != 'http'
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run the monitor
+        run: python scraper.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Save state (also runs if the job is cancelled)
+        if: always()
+        run: python -c "import scraper; scraper.commit_and_push('Save state')"
