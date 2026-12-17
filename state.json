@@ -98,11 +98,11 @@
       "status": "in_stock"
     },
     "25079675": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Premium car culture McLaren 2-Pack Die cast Free Wheel models - White",
-      "price": 1099.0,
-      "status": "out_of_stock"
+      "price": 989.1,
+      "status": "in_stock"
     },
     "25079681": {
       "alerted": true,
