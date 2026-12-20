@@ -59,22 +59,22 @@
       "alerted": true,
       "announced": true,
       "name": "Hot Wheels McLaren F1(HW Fan Driven Series) Die cast mode Royal Blue",
-      "price": 164.68,
-      "status": "in_stock"
-    },
-    "25045656": {
-      "alerted": true,
-      "announced": true,
-      "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
       "price": 179.0,
       "status": "in_stock"
     },
+    "25045656": {
+      "alerted": false,
+      "announced": true,
+      "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
+      "price": 179.0,
+      "status": "out_of_stock"
+    },
     "25045680": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Turbo Cabriolet Die Cast Car- Silver With Black",
-      "price": 164.68,
-      "status": "in_stock"
+      "price": 179.0,
+      "status": "out_of_stock"
     },
     "25052440": {
       "alerted": true,
