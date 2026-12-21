@@ -70,11 +70,11 @@
       "status": "in_stock"
     },
     "25045680": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Turbo Cabriolet Die Cast Car- Silver With Black",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "25052440": {
       "alerted": true,
