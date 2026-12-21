@@ -63,11 +63,11 @@
       "status": "out_of_stock"
     },
     "25045656": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "25045680": {
       "alerted": false,
