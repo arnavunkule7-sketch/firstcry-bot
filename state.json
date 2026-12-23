@@ -3,7 +3,7 @@
     "down": false,
     "since": ""
   },
-  "last_heartbeat": "2026-12-22",
+  "last_heartbeat": "2026-12-23",
   "products": {
     "24390967": {
       "alerted": false,
@@ -49,11 +49,11 @@
       "status": "out_of_stock"
     },
     "25045161": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25045642": {
       "alerted": false,
@@ -63,11 +63,11 @@
       "status": "out_of_stock"
     },
     "25045656": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25045680": {
       "alerted": true,
