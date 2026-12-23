@@ -10,7 +10,8 @@
       "announced": true,
       "name": "Hot Wheels Die-Cast Models 5/5 Silver Series Vintage Club Mercedes-Benz 300 SL Die-Cast Car - Pista",
       "price": 299.0,
-      "status": "out_of_stock"
+      "status": "out_of_stock",
+      "warned": true
     },
     "24473509": {
       "alerted": true,
@@ -84,11 +85,11 @@
       "status": "out_of_stock"
     },
     "25052763": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Ford GT40 die cast car (Mid Engines series) #21/250 - Black",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25053204": {
       "alerted": false,
