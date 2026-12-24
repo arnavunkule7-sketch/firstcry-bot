@@ -57,11 +57,11 @@
       "status": "out_of_stock"
     },
     "25045642": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels McLaren F1(HW Fan Driven Series) Die cast mode Royal Blue",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25045656": {
       "alerted": false,
