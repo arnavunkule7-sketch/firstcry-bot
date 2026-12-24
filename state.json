@@ -64,11 +64,11 @@
       "status": "out_of_stock"
     },
     "25045656": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
       "price": 179.0,
-      "status": "out_of_stock"
+      "status": "in_stock"
     },
     "25045680": {
       "alerted": false,
@@ -81,7 +81,7 @@
       "alerted": false,
       "announced": true,
       "name": "Hot Wheels Ferrari 308 GTS Die cast car(Ferrari Series) #33/250, - Red",
-      "price": 179.0,
+      "price": 50.0,
       "status": "out_of_stock"
     },
     "25052763": {
