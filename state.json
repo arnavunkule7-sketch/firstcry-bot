@@ -21,11 +21,11 @@
       "status": "in_stock"
     },
     "24514773": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels BMW M3 Wagon Die Cast Free Wheel Toy Car - Blue & Gold",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "24776061": {
       "alerted": false,
