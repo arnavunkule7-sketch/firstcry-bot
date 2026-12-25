@@ -50,11 +50,11 @@
       "status": "out_of_stock"
     },
     "25045161": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "25045642": {
       "alerted": true,
