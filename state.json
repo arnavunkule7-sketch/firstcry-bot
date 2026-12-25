@@ -64,11 +64,11 @@
       "status": "in_stock"
     },
     "25045656": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Porsche 911 Gt3 Rs Die Cast Model- Cyan",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "25045680": {
       "alerted": false,
@@ -85,11 +85,11 @@
       "status": "out_of_stock"
     },
     "25052763": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Ford GT40 die cast car (Mid Engines series) #21/250 - Black",
-      "price": 164.68,
-      "status": "in_stock"
+      "price": 179.0,
+      "status": "out_of_stock"
     },
     "25053204": {
       "alerted": false,
