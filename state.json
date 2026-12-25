@@ -50,11 +50,11 @@
       "status": "out_of_stock"
     },
     "25045161": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25045642": {
       "alerted": false,
@@ -85,17 +85,17 @@
       "status": "out_of_stock"
     },
     "25052763": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels Ford GT40 die cast car (Mid Engines series) #21/250 - Black",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "25053204": {
       "alerted": true,
       "announced": true,
       "name": "Hot Wheels Bmw M4 Gt3 Die Cast Car (Hw Starting Grid ) #73/250 - Black",
-      "price": 164.68,
+      "price": 179.0,
       "status": "in_stock"
     },
     "25079675": {
