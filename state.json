@@ -28,11 +28,11 @@
       "status": "out_of_stock"
     },
     "24776061": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels NISSAN SKYLINE HT 2000GT-X (244/250) Toy Car - Black",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "24854850": {
       "alerted": false,
@@ -95,7 +95,7 @@
       "alerted": true,
       "announced": true,
       "name": "Hot Wheels Bmw M4 Gt3 Die Cast Car (Hw Starting Grid ) #73/250 - Black",
-      "price": 164.68,
+      "price": 179.0,
       "status": "in_stock"
     },
     "25079675": {
