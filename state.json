@@ -28,11 +28,11 @@
       "status": "out_of_stock"
     },
     "24776061": {
-      "alerted": false,
+      "alerted": true,
       "announced": true,
       "name": "Hot Wheels NISSAN SKYLINE HT 2000GT-X (244/250) Toy Car - Black",
-      "price": 179.0,
-      "status": "out_of_stock"
+      "price": 164.68,
+      "status": "in_stock"
     },
     "24854850": {
       "alerted": false,
@@ -57,11 +57,11 @@
       "status": "out_of_stock"
     },
     "25045642": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels McLaren F1(HW Fan Driven Series) Die cast mode Royal Blue",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25045656": {
       "alerted": false,
