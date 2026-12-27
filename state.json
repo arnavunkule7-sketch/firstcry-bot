@@ -81,15 +81,15 @@
       "alerted": false,
       "announced": true,
       "name": "Hot Wheels Ferrari 308 GTS Die cast car(Ferrari Series) #33/250, - Red",
-      "price": 179.0,
+      "price": 5.0,
       "status": "out_of_stock"
     },
     "25052763": {
-      "alerted": true,
+      "alerted": false,
       "announced": true,
       "name": "Hot Wheels Ford GT40 die cast car (Mid Engines series) #21/250 - Black",
       "price": 179.0,
-      "status": "in_stock"
+      "status": "out_of_stock"
     },
     "25053204": {
       "alerted": false,
